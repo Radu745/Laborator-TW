@@ -80,7 +80,6 @@ export default function App() {
   return (
     <main>
       <h1>City Explorer</h1>
-      <PanouStatistici />
       
       {incarcare && <p className="stare">Se încarcă destinațiile...</p>}
       {eroare && <p className="stare eroare">A apărut o eroare: {eroare}</p>}
@@ -95,6 +94,7 @@ export default function App() {
           <FormularDestinatie onAdd={handleAdd} />
           
           <Cautare valoare={cautare} onChange={setCautare} />
+          <PanouStatistici />
 
           {/* Afișare mesaje pentru liste goale */}
           {destinatii.length === 0 && (
